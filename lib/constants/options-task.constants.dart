@@ -1,0 +1,1 @@
+enum TaskMenuAction { updateStatus, edit }
